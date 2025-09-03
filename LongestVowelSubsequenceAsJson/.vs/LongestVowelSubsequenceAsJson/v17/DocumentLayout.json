@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PusulaTalent\\LongestVowelSubsequenceAsJson\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F9611A76-F988-411A-8163-37946A97E693}|LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.csproj|c:\\pusulatalent\\longestvowelsubsequenceasjson\\longestvowelsubsequenceasjson\\worddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9611A76-F988-411A-8163-37946A97E693}|LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.csproj|solutionrelative:longestvowelsubsequenceasjson\\worddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9611A76-F988-411A-8163-37946A97E693}|LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.csproj|c:\\pusulatalent\\longestvowelsubsequenceasjson\\longestvowelsubsequenceasjson\\vowelresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9611A76-F988-411A-8163-37946A97E693}|LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.csproj|solutionrelative:longestvowelsubsequenceasjson\\vowelresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9611A76-F988-411A-8163-37946A97E693}|LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.csproj|c:\\pusulatalent\\longestvowelsubsequenceasjson\\longestvowelsubsequenceasjson\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9611A76-F988-411A-8163-37946A97E693}|LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.csproj|solutionrelative:longestvowelsubsequenceasjson\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9611A76-F988-411A-8163-37946A97E693}|LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.csproj|c:\\pusulatalent\\longestvowelsubsequenceasjson\\longestvowelsubsequenceasjson\\longestvowelsubsequenceasjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9611A76-F988-411A-8163-37946A97E693}|LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.csproj|solutionrelative:longestvowelsubsequenceasjson\\longestvowelsubsequenceasjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WordData.cs",
+              "DocumentMoniker": "C:\\PusulaTalent\\LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson\\WordData.cs",
+              "RelativeDocumentMoniker": "LongestVowelSubsequenceAsJson\\WordData.cs",
+              "ToolTip": "C:\\PusulaTalent\\LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson\\WordData.cs",
+              "RelativeToolTip": "LongestVowelSubsequenceAsJson\\WordData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:48:17.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VowelResult.cs",
+              "DocumentMoniker": "C:\\PusulaTalent\\LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson\\VowelResult.cs",
+              "RelativeDocumentMoniker": "LongestVowelSubsequenceAsJson\\VowelResult.cs",
+              "ToolTip": "C:\\PusulaTalent\\LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson\\VowelResult.cs",
+              "RelativeToolTip": "LongestVowelSubsequenceAsJson\\VowelResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:48:09.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\PusulaTalent\\LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson\\Program.cs",
+              "RelativeDocumentMoniker": "LongestVowelSubsequenceAsJson\\Program.cs",
+              "ToolTip": "C:\\PusulaTalent\\LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson\\Program.cs",
+              "RelativeToolTip": "LongestVowelSubsequenceAsJson\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:48:08.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LongestVowelSubsequenceAsJson.cs",
+              "DocumentMoniker": "C:\\PusulaTalent\\LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.cs",
+              "RelativeDocumentMoniker": "LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.cs",
+              "ToolTip": "C:\\PusulaTalent\\LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.cs",
+              "RelativeToolTip": "LongestVowelSubsequenceAsJson\\LongestVowelSubsequenceAsJson.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:48:05.168Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

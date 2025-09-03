@@ -1,0 +1,14 @@
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\bin\Debug\net9.0\FilterPeopleFromXml.exe
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\bin\Debug\net9.0\FilterPeopleFromXml.deps.json
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\bin\Debug\net9.0\FilterPeopleFromXml.runtimeconfig.json
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\bin\Debug\net9.0\FilterPeopleFromXml.dll
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\bin\Debug\net9.0\FilterPeopleFromXml.pdb
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\obj\Debug\net9.0\FilterPeopleFromXml.GeneratedMSBuildEditorConfig.editorconfig
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\obj\Debug\net9.0\FilterPeopleFromXml.AssemblyInfoInputs.cache
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\obj\Debug\net9.0\FilterPeopleFromXml.AssemblyInfo.cs
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\obj\Debug\net9.0\FilterPeopleFromXml.csproj.CoreCompileInputs.cache
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\obj\Debug\net9.0\FilterPeopleFromXml.dll
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\obj\Debug\net9.0\refint\FilterPeopleFromXml.dll
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\obj\Debug\net9.0\FilterPeopleFromXml.pdb
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\obj\Debug\net9.0\FilterPeopleFromXml.genruntimeconfig.cache
+C:\PusulaTalent\FilterPeopleFromXml\FilterPeopleFromXml\obj\Debug\net9.0\ref\FilterPeopleFromXml.dll

@@ -1,0 +1,14 @@
+C:\PusulaTalent\FilterEmployees\FilterEmployees\bin\Debug\net9.0\FilterEmployees.exe
+C:\PusulaTalent\FilterEmployees\FilterEmployees\bin\Debug\net9.0\FilterEmployees.deps.json
+C:\PusulaTalent\FilterEmployees\FilterEmployees\bin\Debug\net9.0\FilterEmployees.runtimeconfig.json
+C:\PusulaTalent\FilterEmployees\FilterEmployees\bin\Debug\net9.0\FilterEmployees.dll
+C:\PusulaTalent\FilterEmployees\FilterEmployees\bin\Debug\net9.0\FilterEmployees.pdb
+C:\PusulaTalent\FilterEmployees\FilterEmployees\obj\Debug\net9.0\FilterEmployees.GeneratedMSBuildEditorConfig.editorconfig
+C:\PusulaTalent\FilterEmployees\FilterEmployees\obj\Debug\net9.0\FilterEmployees.AssemblyInfoInputs.cache
+C:\PusulaTalent\FilterEmployees\FilterEmployees\obj\Debug\net9.0\FilterEmployees.AssemblyInfo.cs
+C:\PusulaTalent\FilterEmployees\FilterEmployees\obj\Debug\net9.0\FilterEmployees.csproj.CoreCompileInputs.cache
+C:\PusulaTalent\FilterEmployees\FilterEmployees\obj\Debug\net9.0\FilterEmployees.dll
+C:\PusulaTalent\FilterEmployees\FilterEmployees\obj\Debug\net9.0\refint\FilterEmployees.dll
+C:\PusulaTalent\FilterEmployees\FilterEmployees\obj\Debug\net9.0\FilterEmployees.pdb
+C:\PusulaTalent\FilterEmployees\FilterEmployees\obj\Debug\net9.0\FilterEmployees.genruntimeconfig.cache
+C:\PusulaTalent\FilterEmployees\FilterEmployees\obj\Debug\net9.0\ref\FilterEmployees.dll

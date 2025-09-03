@@ -1,0 +1,14 @@
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\obj\Debug\net9.0\MaxIncreasingSubArrayAsJson.GeneratedMSBuildEditorConfig.editorconfig
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\obj\Debug\net9.0\MaxIncreasingSubArrayAsJson.AssemblyInfoInputs.cache
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\obj\Debug\net9.0\MaxIncreasingSubArrayAsJson.AssemblyInfo.cs
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\obj\Debug\net9.0\MaxIncreasingSubArrayAsJson.csproj.CoreCompileInputs.cache
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\bin\Debug\net9.0\MaxIncreasingSubArrayAsJson.exe
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\bin\Debug\net9.0\MaxIncreasingSubArrayAsJson.deps.json
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\bin\Debug\net9.0\MaxIncreasingSubArrayAsJson.runtimeconfig.json
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\bin\Debug\net9.0\MaxIncreasingSubArrayAsJson.dll
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\bin\Debug\net9.0\MaxIncreasingSubArrayAsJson.pdb
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\obj\Debug\net9.0\MaxIncreasingSubArrayAsJson.dll
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\obj\Debug\net9.0\refint\MaxIncreasingSubArrayAsJson.dll
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\obj\Debug\net9.0\MaxIncreasingSubArrayAsJson.pdb
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\obj\Debug\net9.0\MaxIncreasingSubArrayAsJson.genruntimeconfig.cache
+C:\PusulaTalent\MaxIncreasingSubArrayAsJson\MaxIncreasingSubArrayAsJson\obj\Debug\net9.0\ref\MaxIncreasingSubArrayAsJson.dll

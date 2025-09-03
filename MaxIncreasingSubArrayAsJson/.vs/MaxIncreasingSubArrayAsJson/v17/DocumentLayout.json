@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\PusulaTalent\\MaxIncreasingSubArrayAsJson\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9B46D69B-7CE5-425A-AAA9-20B231AC2CF3}|MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson.csproj|c:\\pusulatalent\\maxincreasingsubarrayasjson\\maxincreasingsubarrayasjson\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B46D69B-7CE5-425A-AAA9-20B231AC2CF3}|MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson.csproj|solutionrelative:maxincreasingsubarrayasjson\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B46D69B-7CE5-425A-AAA9-20B231AC2CF3}|MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson.csproj|c:\\pusulatalent\\maxincreasingsubarrayasjson\\maxincreasingsubarrayasjson\\maxincreasingsubarrayasjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B46D69B-7CE5-425A-AAA9-20B231AC2CF3}|MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson.csproj|solutionrelative:maxincreasingsubarrayasjson\\maxincreasingsubarrayasjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B46D69B-7CE5-425A-AAA9-20B231AC2CF3}|MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson.csproj|c:\\pusulatalent\\maxincreasingsubarrayasjson\\maxincreasingsubarrayasjson\\arraydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B46D69B-7CE5-425A-AAA9-20B231AC2CF3}|MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson.csproj|solutionrelative:maxincreasingsubarrayasjson\\arraydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\PusulaTalent\\MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson\\Program.cs",
+              "RelativeDocumentMoniker": "MaxIncreasingSubArrayAsJson\\Program.cs",
+              "ToolTip": "C:\\PusulaTalent\\MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson\\Program.cs",
+              "RelativeToolTip": "MaxIncreasingSubArrayAsJson\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:48:33.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ArrayData.cs",
+              "DocumentMoniker": "C:\\PusulaTalent\\MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson\\ArrayData.cs",
+              "RelativeDocumentMoniker": "MaxIncreasingSubArrayAsJson\\ArrayData.cs",
+              "ToolTip": "C:\\PusulaTalent\\MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson\\ArrayData.cs",
+              "RelativeToolTip": "MaxIncreasingSubArrayAsJson\\ArrayData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:48:30.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MaxIncreasingSubArrayAsJson.cs",
+              "DocumentMoniker": "C:\\PusulaTalent\\MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson.cs",
+              "RelativeDocumentMoniker": "MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson.cs",
+              "ToolTip": "C:\\PusulaTalent\\MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson.cs",
+              "RelativeToolTip": "MaxIncreasingSubArrayAsJson\\MaxIncreasingSubArrayAsJson.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:31:27.421Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
